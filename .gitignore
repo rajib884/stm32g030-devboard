@@ -1,0 +1,35 @@
+# Altium generated files and folders
+Project Logs for */
+Project Outputs for */
+History/
+Rubbish/
+__Previews/
+*.LOG
+*.log
+*.Cam
+*.apr
+*.DRR
+*.EXTREP
+*.LDP
+*.REP
+*.drc
+Design Rule Check*.html
+*.SchDocPreview
+*.PcbDocPreview
+*.PcbDoc.htm
+*.SchDoc.htm
+*.PrjPcb.htm
+
+# Altium / Windows temporary files
+*.~(1).*
+*.~(2).*
+*.~(3).*
+*.bak
+*.tmp
+*.ddb
+Thumbs.db
+desktop.ini
+.megaignore
+
+# OS files
+.DS_Store

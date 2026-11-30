@@ -1,0 +1,15 @@
+* text=auto
+
+# Altium design files are binary/proprietary; do not normalize or diff as text.
+*.SchDoc -text
+*.PcbDoc -text
+*.PrjPcb -text
+*.OutJob -text
+*.PrjPcbStructure -text
+
+# Keep generated documentation and fabrication files byte-for-byte.
+*.pdf -text
+*.png -text
+*.gbr -text
+*.TXT -text
+*.DRR -text
